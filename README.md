@@ -1,6 +1,6 @@
-## Oi! Eu sou estudante de Análise e Desenvolvimento de Sistemas 👋
+## Olá! Eu sou Mario Sergio Desenvolvedor Full-Stack 👋
 
-Atualmente curso **Análise e Desenvolvimento de Sistemas (ADS)**, com foco em lógica de programação, análise de processos e construção de soluções tecnológicas.  
+Atualmente cursando **Análise e Desenvolvimento de Sistemas (ADS)**, com foco em lógica de programação, análise de processos e construção de soluções tecnológicas.  
 Tenho forte perfil analítico, visão sistêmica e interesse em transformar processos em soluções digitais eficientes.
 
 ---
@@ -26,10 +26,10 @@ Desenvolver uma base sólida em tecnologia, unindo lógica, organização de sis
 
 ### 📫 Onde me encontrar
 <div> 
-  <a href="https://www.linkedin.com/" target="_blank">
+  <a href="https://www.linkedin.com/in/mario-sergio-macedo/" target="_blank">
     <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white">
   </a>
-  <a href="mailto:seuemail@gmail.com">
+  <a href="mailto:mariosergiofsa2@gmail.com">
     <img src="https://img.shields.io/badge/-Gmail-%23D14836?style=for-the-badge&logo=gmail&logoColor=white">
   </a>
 </div>

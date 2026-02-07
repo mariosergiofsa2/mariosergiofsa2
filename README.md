@@ -5,7 +5,7 @@ Tenho forte perfil analítico, visão sistêmica e interesse em transformar proc
 
 ---
 
-### 🧠 Em aprendizado
+### 🧠 Linguagens
 <div style="display: inline_block"><br>
   <img align="center" alt="HTML" height="30" width="40"
     src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg">
@@ -15,6 +15,8 @@ Tenho forte perfil analítico, visão sistêmica e interesse em transformar proc
     src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg">
   <img align="center" alt="PHP" height="30" width="40"
     src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg">
+  <img align="center" alt="SQL" height="30" width="40"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg">
 </div>
 
 ---
